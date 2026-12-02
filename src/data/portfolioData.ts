@@ -332,10 +332,10 @@ export const PROJECTS: ProjectItem[] = [
     },
     images: [
       {
-        src: "/projects/khqr-engine.svg",
+        src: "/projects/khqr-cover.jpg",
         caption: {
-          en: "EMVCo KHQR Dynamic Payload + NBC Real-Time Verification UI",
-          km: "ទម្រង់ Dynamic EMVCo KHQR និងការផ្ទៀងផ្ទាត់ Real-time ពី NBC",
+          en: "Customer scanning a KHQR code to pay at checkout (photo: iMin Technology / Pexels)",
+          km: "អតិថិជនស្កេនកូដ KHQR ដើម្បីទូទាត់នៅកន្លែងគិតលុយ",
         },
       },
       {

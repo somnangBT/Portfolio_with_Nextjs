@@ -60,6 +60,23 @@ import {
   ThemePreset,
 } from "@/data/portfolioData";
 
+const MARQUEE_ITEMS = [
+  "Next.js 16",
+  "React 19",
+  "TypeScript",
+  "Laravel 12",
+  "Java Spring Boot",
+  "C# ASP.NET",
+  "Flutter",
+  "Kotlin Multiplatform",
+  "EMVCo KHQR",
+  "NBC Bakong API",
+  "Telegram Bot Webhooks",
+  "JWT Security",
+  "MySQL & Supabase",
+  "Tailwind CSS v4",
+];
+
 const LIKES_STORAGE_KEY = "somnang_portfolio_likes_v1";
 const INQUIRIES_STORAGE_KEY = "somnang_portfolio_inquiries_v1";
 const THEME_STORAGE_KEY = "somnang_portfolio_theme_v1";
@@ -292,7 +309,6 @@ export default function PortfolioApp() {
         onToggleLang={setLang}
         activeTheme={activeTheme}
         onSelectTheme={handleSelectTheme}
-        onOpenCv={() => setCvOpen(true)}
         onOpenCms={() => setCmsOpen(true)}
         onOpenIntake={() => openIntakeWithTopic("")}
         isReadonly={isReadonly}
@@ -497,6 +513,30 @@ export default function PortfolioApp() {
                   </p>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ================= MARQUEE TICKER ================= */}
+        <section
+          aria-label="Tech stack ticker"
+          className="mx-auto max-w-[1220px] px-4 pb-2 sm:px-6 lg:px-8"
+        >
+          <div className="group overflow-hidden rounded-2xl bg-[#111315] py-3.5 [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+            <div className="animate-marquee flex w-max group-hover:[animation-play-state:paused]">
+              {[0, 1].map((half) => (
+                <div key={half} aria-hidden={half === 1} className="flex items-center">
+                  {MARQUEE_ITEMS.map((item) => (
+                    <span
+                      key={item}
+                      className="flex items-center whitespace-nowrap text-sm font-semibold tracking-wide text-zinc-200"
+                    >
+                      <span className="px-5">{item}</span>
+                      <span className="bg-theme h-1.5 w-1.5 shrink-0 rounded-full" />
+                    </span>
+                  ))}
+                </div>
+              ))}
             </div>
           </div>
         </section>
@@ -1217,7 +1257,7 @@ export default function PortfolioApp() {
       />
 
       <ProjectCaseStudyModal
-        key={activeProject?.id ?? "closed"}
+        key={`project-${activeProject?.id ?? "closed"}`}
         project={activeProject}
         lang={lang}
         isLiked={activeProject ? Boolean(likedIds[activeProject.id]) : false}
@@ -1232,7 +1272,7 @@ export default function PortfolioApp() {
       />
 
       <IntakeModal
-        key={intakePrefill || (intakeOpen ? "open" : "closed")}
+        key={`intake-${intakePrefill || (intakeOpen ? "open" : "closed")}`}
         open={intakeOpen}
         lang={lang}
         prefillTopic={intakePrefill}

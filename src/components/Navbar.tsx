@@ -19,7 +19,6 @@ interface NavbarProps {
   onToggleLang: (next: Lang) => void;
   activeTheme: ThemePreset;
   onSelectTheme: (preset: ThemePreset) => void;
-  onOpenCv: () => void;
   onOpenCms: () => void;
   onOpenIntake: () => void;
   isReadonly: boolean;
@@ -30,7 +29,6 @@ export default function Navbar({
   onToggleLang,
   activeTheme,
   onSelectTheme,
-  onOpenCv,
   onOpenCms,
   onOpenIntake,
   isReadonly,
@@ -233,15 +231,15 @@ export default function Navbar({
             )}
           </div>
 
-          {/* CV Button */}
-          <button
-            type="button"
-            onClick={onOpenCv}
+          {/* CV Button — direct PDF download */}
+          <a
+            href={PROFILE.cvPdfUrl}
+            download="CV_YORN_Somnang_SE.pdf"
             className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-xs font-semibold text-zinc-800 shadow-xs transition hover:border-zinc-300 hover:bg-zinc-50"
           >
             <FileText className="h-3.5 w-3.5 text-theme" />
             {t.cv}
-          </button>
+          </a>
 
           {/* Share View-Only Link Button */}
           <div className="relative shrink-0">
@@ -335,17 +333,15 @@ export default function Navbar({
             ))}
           </div>
           <div className="mt-4 grid grid-cols-2 gap-2">
-            <button
-              type="button"
-              onClick={() => {
-                setMobileMenuOpen(false);
-                onOpenCv();
-              }}
+            <a
+              href={PROFILE.cvPdfUrl}
+              download="CV_YORN_Somnang_SE.pdf"
+              onClick={() => setMobileMenuOpen(false)}
               className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-zinc-200 px-3 py-2 text-xs font-semibold text-zinc-800"
             >
               <FileText className="h-3.5 w-3.5 text-theme" />
               {t.cv}
-            </button>
+            </a>
             <button
               type="button"
               onClick={() => {

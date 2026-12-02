@@ -65,7 +65,7 @@ export function ServiceModal({
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-2xl overflow-hidden rounded-3xl border border-white/10 bg-[#111315] p-6 text-white shadow-2xl sm:p-8"
+        className="relative max-h-[92vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-white/10 bg-[#111315] p-6 text-white shadow-2xl sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -936,14 +936,24 @@ export function CmsModal({
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    if (adminEmail.trim() === "admin@somnang.dev" && adminPass === "demo2026") {
+    const cmsEmail = process.env.NEXT_PUBLIC_CMS_EMAIL;
+    const cmsPassword = process.env.NEXT_PUBLIC_CMS_PASSWORD;
+    if (!cmsEmail || !cmsPassword) {
+      setErr(
+        lang === "km"
+          ? "CMS មិនទាន់បានកំណត់រចនាសម្ព័ន្ធទេ។"
+          : "CMS sign-in is not configured."
+      );
+      return;
+    }
+    if (adminEmail.trim() === cmsEmail && adminPass === cmsPassword) {
       setErr("");
       setUnlocked(true);
     } else {
       setErr(
         lang === "km"
-          ? "អ៊ីមែល ឬពាក្យសម្ងាត់ Demo មិនត្រឹមត្រូវ។ ចុចប៊ូតុង Demo ខាងក្រោម!"
-          : "Invalid credentials. Use the Demo Preview credentials below."
+          ? "អ៊ីមែល ឬពាក្យសម្ងាត់មិនត្រឹមត្រូវ។"
+          : "Invalid credentials."
       );
     }
   };
@@ -954,7 +964,7 @@ export function CmsModal({
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-lg rounded-3xl border border-zinc-200 bg-white p-6 shadow-2xl sm:p-8"
+        className="relative max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-3xl border border-zinc-200 bg-white p-6 shadow-2xl sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -989,7 +999,7 @@ export function CmsModal({
                   required
                   value={adminEmail}
                   onChange={(e) => setAdminEmail(e.target.value)}
-                  placeholder="admin@somnang.dev"
+                  placeholder="Admin email"
                   className="mt-1 w-full rounded-xl border border-zinc-200 bg-zinc-50 px-3.5 py-2.5 text-sm outline-none focus:border-cyan-500 focus:bg-white"
                 />
               </div>
@@ -1014,19 +1024,6 @@ export function CmsModal({
               </button>
             </form>
 
-            <div className="mt-4 flex items-center justify-between rounded-xl border border-zinc-200 bg-zinc-50 px-3.5 py-2.5 text-[11px] text-zinc-600">
-              <span>Demo: admin@somnang.dev / demo2026</span>
-              <button
-                type="button"
-                onClick={() => {
-                  setAdminEmail("admin@somnang.dev");
-                  setAdminPass("demo2026");
-                }}
-                className="font-bold text-theme hover:underline"
-              >
-                Auto-fill
-              </button>
-            </div>
           </div>
         ) : (
           <div>

@@ -74,6 +74,19 @@ body.lang-km {
   }
 }
 
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marqueeScroll 32s linear infinite;
+}
+
 .animate-hero-slide-next {
   animation: heroSlideInNext 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
