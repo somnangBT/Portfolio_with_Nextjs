@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0B0E17"/>
+  <radialGradient id="flArchGlow" cx="0.5" cy="0.35" r="0.6">
+    <stop offset="0%" stop-color="#8B1C62" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#8B1C62" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="800" height="500" fill="url(#flArchGlow)"/>
+
+  <text x="400" y="48" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Flutter Book Store — GetX &amp; SQLite Architecture</text>
+  <text x="400" y="72" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="12">lib/screen → lib/controller (GetX) → lib/service &amp; lib/data (sqflite book.db)</text>
+
+  <!-- Column 1: Screens -->
+  <rect x="56" y="106" width="204" height="332" rx="16" fill="#141827" stroke="#A855F7" stroke-width="1.8"/>
+  <text x="158" y="136" text-anchor="middle" fill="#E9D5FF" font-family="monospace" font-size="12" font-weight="800">FLUTTER SCREENS (12)</text>
+  <rect x="74" y="154" width="168" height="38" rx="8" fill="#1E2438"/>
+  <text x="158" y="177" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11">Startup / Main / Home</text>
+  <rect x="74" y="202" width="168" height="38" rx="8" fill="#1E2438"/>
+  <text x="158" y="225" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11">BookDetail &amp; Search</text>
+  <rect x="74" y="250" width="168" height="38" rx="8" fill="#1E2438"/>
+  <text x="158" y="273" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11">Favorite &amp; Cart (+Badge)</text>
+  <rect x="74" y="298" width="168" height="38" rx="8" fill="#1E2438"/>
+  <text x="158" y="321" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11">Checkout &amp; Account</text>
+  <rect x="74" y="346" width="168" height="38" rx="8" fill="#1E2438"/>
+  <text x="158" y="369" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11">Login / Register / Reset</text>
+  <text x="158" y="416" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Khmer Fonts Bundled</text>
+
+  <path d="M266 272 H292" stroke="#E879F9" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="298,272 290,266 290,278" fill="#E879F9"/>
+
+  <!-- Column 2: GetX Controllers & Services -->
+  <rect x="302" y="106" width="204" height="332" rx="16" fill="#141827" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="404" y="136" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="12" font-weight="800">GETX &amp; SERVICES</text>
+  <rect x="320" y="156" width="168" height="50" rx="8" fill="#1E293B"/>
+  <text x="404" y="178" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">CategoryController</text>
+  <text x="404" y="195" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="10">Filter &amp; Tab State</text>
+
+  <rect x="320" y="218" width="168" height="50" rx="8" fill="#1E293B"/>
+  <text x="404" y="240" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">ProductController</text>
+  <text x="404" y="257" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="10">→ ProductService</text>
+
+  <rect x="320" y="280" width="168" height="50" rx="8" fill="#1E293B"/>
+  <text x="404" y="302" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">OrderController</text>
+  <text x="404" y="319" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="10">→ OrderService (Cart Sum)</text>
+
+  <rect x="320" y="346" width="168" height="44" rx="8" fill="#0F172A" stroke="#334155"/>
+  <text x="404" y="372" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="11" font-weight="700">http ^1.6.0 Client</text>
+  <text x="404" y="416" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Get ^4.7.3 Reactive</text>
+
+  <path d="M512 272 H538" stroke="#34D399" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="544,272 536,266 536,278" fill="#34D399"/>
+
+  <!-- Column 3: Data Layer -->
+  <rect x="548" y="106" width="196" height="332" rx="16" fill="#141827" stroke="#10B981" stroke-width="1.8"/>
+  <text x="646" y="136" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="12" font-weight="800">LOCAL DATA LAYER</text>
+  <rect x="564" y="160" width="164" height="72" rx="10" fill="#1E293B"/>
+  <text x="646" y="185" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="11.5" font-weight="700">DbManager (sqflite)</text>
+  <text x="646" y="204" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="10">book.db SQLite Schema</text>
+  <text x="646" y="220" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="10">Products &amp; Orders Tables</text>
+
+  <rect x="564" y="248" width="164" height="66" rx="10" fill="#1E293B"/>
+  <text x="646" y="273" text-anchor="middle" fill="#F472B6" font-family="monospace" font-size="11.5" font-weight="700">SharedPrefManager</text>
+  <text x="646" y="294" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="10">Guest / Auth Session State</text>
+
+  <rect x="564" y="328" width="164" height="62" rx="10" fill="#1E293B"/>
+  <text x="646" y="352" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="11" font-weight="700">FileStorageManager</text>
+  <text x="646" y="372" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">path_provider + Assets</text>
+  <text x="646" y="416" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Cross-Platform iOS/Android</text>
+</svg>

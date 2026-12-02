@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="flBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0E17"/>
+      <stop offset="100%" stop-color="#141824"/>
+    </linearGradient>
+    <radialGradient id="flGlow1" cx="0.22" cy="0.3" r="0.58">
+      <stop offset="0%" stop-color="#8B1C62" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8B1C62" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="flGlow2" cx="0.82" cy="0.72" r="0.55">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#flBg)"/>
+  <rect width="800" height="500" fill="url(#flGlow1)"/>
+  <rect width="800" height="500" fill="url(#flGlow2)"/>
+
+  <!-- Subtle Grid -->
+  <g opacity="0.08" stroke="#38BDF8" stroke-width="1">
+    <path d="M0 100 H800 M0 200 H800 M0 300 H800 M0 400 H800"/>
+    <path d="M160 0 V500 M320 0 V500 M480 0 V500 M640 0 V500"/>
+  </g>
+
+  <!-- Left Flutter Mobile Phone Mockup -->
+  <rect x="64" y="34" width="238" height="432" rx="30" fill="#111827" stroke="#374151" stroke-width="3"/>
+  <rect x="74" y="44" width="218" height="412" rx="22" fill="#FFFFFF"/>
+  <rect x="148" y="52" width="70" height="14" rx="7" fill="#111827"/>
+
+  <!-- Brand Header using real app_color.dart (#570742) -->
+  <rect x="74" y="72" width="218" height="50" fill="#570742"/>
+  <text x="90" y="96" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800">Book Store App</text>
+  <text x="90" y="112" fill="#F5D0FE" font-family="monospace" font-size="9">Flutter + SQLite • Guest</text>
+  <circle cx="268" cy="96" r="10" fill="#EC4899"/>
+  <text x="268" y="100" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="800">3</text>
+
+  <!-- Category Pills from home_screen.dart -->
+  <rect x="84" y="132" width="38" height="22" rx="11" fill="#570742"/>
+  <text x="103" y="146.5" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700">All</text>
+  <rect x="128" y="132" width="70" height="22" rx="11" fill="#F3E8FF"/>
+  <text x="163" y="146" text-anchor="middle" fill="#570742" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700">Novel / Art</text>
+  <rect x="204" y="132" width="76" height="22" rx="11" fill="#F3E8FF"/>
+  <text x="242" y="146" text-anchor="middle" fill="#570742" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700">Tech &amp; Code</text>
+
+  <!-- 2 Book Cards -->
+  <rect x="84" y="164" width="94" height="142" rx="12" fill="#FFFDFD" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="92" y="172" width="78" height="82" rx="8" fill="#FDF2F8"/>
+  <text x="131" y="218" text-anchor="middle" fill="#570742" font-family="monospace" font-size="11" font-weight="800">BOOK 01</text>
+  <text x="92" y="272" fill="#111827" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Flutter UI</text>
+  <text x="92" y="290" fill="#570742" font-family="monospace" font-size="11" font-weight="800">$14.90</text>
+
+  <rect x="188" y="164" width="94" height="142" rx="12" fill="#FFFDFD" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="196" y="172" width="78" height="82" rx="8" fill="#EFF6FF"/>
+  <text x="235" y="218" text-anchor="middle" fill="#1D4ED8" font-family="monospace" font-size="11" font-weight="800">BOOK 02</text>
+  <text x="196" y="272" fill="#111827" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Dart OOP</text>
+  <text x="196" y="290" fill="#570742" font-family="monospace" font-size="11" font-weight="800">$18.50</text>
+
+  <!-- Checkout / SQLite Box -->
+  <rect x="84" y="318" width="198" height="78" rx="12" fill="#FDF4FF" stroke="#E9D5FF"/>
+  <text x="96" y="338" fill="#570742" font-family="monospace" font-size="9.5" font-weight="800">DbManager • book.db (SQLite)</text>
+  <text x="96" y="356" fill="#374151" font-family="system-ui, sans-serif" font-size="10">GetX Reactive Cart &amp; Checkout</text>
+  <rect x="96" y="366" width="174" height="20" rx="8" fill="#570742"/>
+  <text x="183" y="379.5" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700">Confirm Order ($33.40)</text>
+
+  <!-- Bottom Tabs -->
+  <rect x="74" y="410" width="218" height="46" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="106" y="438" text-anchor="middle" fill="#570742" font-family="system-ui, sans-serif" font-size="9.5" font-weight="800">Home</text>
+  <text x="158" y="438" text-anchor="middle" fill="#6B7280" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600">Search</text>
+  <text x="210" y="438" text-anchor="middle" fill="#6B7280" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600">Cart</text>
+  <text x="262" y="438" text-anchor="middle" fill="#6B7280" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600">Account</text>
+
+  <!-- Right Info Panel -->
+  <rect x="332" y="44" width="414" height="412" rx="20" fill="#131722" stroke="#2B3144" stroke-width="1.5"/>
+  <rect x="356" y="68" width="150" height="24" rx="12" fill="#8B1C62" fill-opacity="0.28"/>
+  <text x="431" y="84" text-anchor="middle" fill="#F5D0FE" font-family="monospace" font-size="10.5" font-weight="700">FLUTTER • DART 3.10</text>
+
+  <text x="356" y="122" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Book Store Mobile Application</text>
+  <text x="356" y="144" fill="#94A3B8" font-family="monospace" font-size="11">github.com/somnangBT/School-Project-With-Dart_Programming</text>
+
+  <rect x="356" y="168" width="366" height="62" rx="12" fill="#1C2233" stroke="#334155"/>
+  <text x="374" y="191" fill="#F472B6" font-family="monospace" font-size="11" font-weight="700">01. GETX STATE &amp; 12 FULL APP SCREENS</text>
+  <text x="374" y="213" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11.5">ProductController, OrderController &amp; CategoryController reactive sync</text>
+
+  <rect x="356" y="242" width="366" height="62" rx="12" fill="#1C2233" stroke="#334155"/>
+  <text x="374" y="265" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">02. SQLITE (sqflite) &amp; SHARED PREFERENCES</text>
+  <text x="374" y="287" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11.5">Local book.db tables, FileStorageManager &amp; persistent user session</text>
+
+  <rect x="356" y="316" width="366" height="62" rx="12" fill="#1C2233" stroke="#334155"/>
+  <text x="374" y="339" fill="#34D399" font-family="monospace" font-size="11" font-weight="700">03. KHMER TYPOGRAPHY &amp; E-COMMERCE FLOWS</text>
+  <text x="374" y="361" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11.5">Hanuman, KantumruyPro &amp; NotoSansKhmer · Search, Cart &amp; Checkout</text>
+
+  <!-- Tech Pills -->
+  <rect x="356" y="396" width="84" height="32" rx="8" fill="#0284C7"/>
+  <text x="398" y="416" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">Flutter</text>
+  <rect x="448" y="396" width="82" height="32" rx="8" fill="#570742"/>
+  <text x="489" y="416" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">GetX</text>
+  <rect x="538" y="396" width="88" height="32" rx="8" fill="#0F766E"/>
+  <text x="582" y="416" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">SQLite</text>
+  <rect x="634" y="396" width="88" height="32" rx="8" fill="#334155"/>
+  <text x="678" y="416" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">Android/iOS</text>
+</svg>

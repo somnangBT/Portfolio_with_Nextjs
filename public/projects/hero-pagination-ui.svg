@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -64 800 564" fill="none">
+  <rect x="0" y="-64" width="800" height="564" fill="#ECFEFF"/>
+  <rect x="48" y="40" width="704" height="420" rx="22" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+  <text x="84" y="84" fill="#0F172A" font-family="system-ui, sans-serif" font-size="19" font-weight="800">UI/UX Systems, Media Carousel &amp; Paginated Catalog</text>
+  <text x="84" y="108" fill="#0891B2" font-family="monospace" font-size="12">React Router • Custom Pagination Utility • Khmer + English SEO</text>
+
+  <!-- Hero Carousel Mockup -->
+  <rect x="84" y="130" width="632" height="146" rx="16" fill="#0F172A"/>
+  <text x="112" y="164" fill="#FDBA74" font-family="monospace" font-size="11" font-weight="700">3-SLOT SHOWCASE CAROUSEL</text>
+  <text x="112" y="194" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Video (.mp4) + Landscape Poster + Embed</text>
+  <text x="112" y="218" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Ken Burns motion • Pause-on-hover • Auto-advance • Thumbnail strip</text>
+  <rect x="112" y="236" width="84" height="22" rx="6" fill="#0891B2"/>
+  <rect x="206" y="236" width="84" height="22" rx="6" fill="#1E293B" stroke="#475569"/>
+  <rect x="300" y="236" width="84" height="22" rx="6" fill="#1E293B" stroke="#475569"/>
+
+  <!-- Pagination Bar Showcase -->
+  <rect x="84" y="294" width="632" height="134" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="110" y="324" fill="#0F172A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Searchable /categories &amp; 4×2 Product Pagination (pagination.js)</text>
+  <rect x="110" y="342" width="110" height="32" rx="16" fill="#0891B2"/>
+  <text x="165" y="362" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">All (9 Items)</text>
+  <rect x="230" y="342" width="104" height="32" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="282" y="362" text-anchor="middle" fill="#334155" font-family="system-ui, sans-serif" font-size="11.5">Electronics</text>
+  <rect x="344" y="342" width="90" height="32" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="389" y="362" text-anchor="middle" fill="#334155" font-family="system-ui, sans-serif" font-size="11.5">Clothing</text>
+  <rect x="444" y="342" width="76" height="32" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="482" y="362" text-anchor="middle" fill="#334155" font-family="system-ui, sans-serif" font-size="11.5">Books</text>
+  <rect x="530" y="342" width="78" height="32" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="569" y="362" text-anchor="middle" fill="#334155" font-family="system-ui, sans-serif" font-size="11.5">Drinks</text>
+
+  <!-- Page Numbers -->
+  <rect x="290" y="388" width="220" height="28" rx="8" fill="#0F172A"/>
+  <text x="400" y="406" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="11.5">‹   [1]   2   3   ›   • 8 / page</text>
+</svg>

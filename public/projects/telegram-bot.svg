@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -64 800 564" fill="none">
+  <rect x="0" y="-64" width="800" height="564" fill="#0F172A"/>
+  <rect x="115" y="42" width="570" height="416" rx="24" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+  <rect x="115" y="42" width="570" height="56" rx="24" fill="#0891B2"/>
+  <circle cx="152" cy="70" r="16" fill="#FFFFFF" fill-opacity="0.2"/>
+  <text x="152" y="75" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800">TG</text>
+  <text x="180" y="67" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="800">LuckShop Live Order Bot</text>
+  <text x="180" y="84" fill="#CFFAFE" font-family="system-ui, sans-serif" font-size="11">1 Order = 1 Live Message (editMessageText)</text>
+
+  <!-- Telegram message bubble -->
+  <rect x="148" y="120" width="504" height="248" rx="16" fill="#0F172A" stroke="#334155"/>
+  <text x="172" y="150" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="14" font-weight="800">🛍️ NEW ORDER #1084 — LuckShop Cambodia</text>
+  <text x="172" y="178" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12.5">👤 Customer: Sok Dara • 📞 012 345 678</text>
+  <text x="172" y="202" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12.5">💳 Method: ⚡ Bakong KHQR (somnang_yorn@bkrt)</text>
+  <text x="172" y="226" fill="#34D399" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">✅ Paid Verified (NBC Bakong) • Ref: 9a7f...e21b</text>
+  <text x="172" y="250" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">📦 Total: $48.50 (194,000 KHR) • Status: Delivering</text>
+  <line x1="172" y1="268" x2="628" y2="268" stroke="#1E293B"/>
+  <text x="172" y="290" fill="#94A3B8" font-family="monospace" font-size="11">Updated in-place via telegram_message_id (No Spam)</text>
+
+  <!-- Inline callback buttons -->
+  <rect x="172" y="310" width="144" height="38" rx="10" fill="#1E293B" stroke="#06B6D4"/>
+  <text x="244" y="334" text-anchor="middle" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="12" font-weight="700">🛵 Approve Delivery</text>
+  <rect x="328" y="310" width="144" height="38" rx="10" fill="#1E293B" stroke="#10B981"/>
+  <text x="400" y="334" text-anchor="middle" fill="#34D399" font-family="system-ui, sans-serif" font-size="12" font-weight="700">✅ Mark Completed</text>
+  <rect x="484" y="310" width="144" height="38" rx="10" fill="#1E293B" stroke="#EF4444"/>
+  <text x="556" y="334" text-anchor="middle" fill="#FCA5A5" font-family="system-ui, sans-serif" font-size="12" font-weight="700">❌ Cancel + Restock</text>
+
+  <text x="400" y="424" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11.5">Verified via X-Telegram-Bot-Api-Secret-Token (hash_equals)</text>
+</svg>

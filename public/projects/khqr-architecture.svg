@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F8FAFC"/>
+  <rect x="48" y="48" width="704" height="404" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="84" y="94" fill="#0F172A" font-family="system-ui, sans-serif" font-size="20" font-weight="800">KHQR Anti-Fraud &amp; Interbank Verification Pipeline</text>
+  <text x="84" y="118" fill="#64748B" font-family="system-ui, sans-serif" font-size="13">React EMVCo Generator ➔ Laravel 12 Guard ➔ NBC Bakong Open API ➔ MySQL lockForUpdate()</text>
+
+  <!-- 4 Pipeline Boxes -->
+  <rect x="84" y="156" width="142" height="122" rx="14" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.5"/>
+  <text x="100" y="186" fill="#0891B2" font-family="monospace" font-size="11" font-weight="700">STEP 01</text>
+  <text x="100" y="210" fill="#0F172A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">TLV + CRC16</text>
+  <text x="100" y="232" fill="#475569" font-family="system-ui, sans-serif" font-size="11.5">Generate QR &amp;</text>
+  <text x="100" y="248" fill="#475569" font-family="system-ui, sans-serif" font-size="11.5">RFC 1321 MD5</text>
+
+  <path d="M234 217 H256" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round"/>
+
+  <rect x="262" y="156" width="142" height="122" rx="14" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="278" y="186" fill="#EA580C" font-family="monospace" font-size="11" font-weight="700">STEP 02</text>
+  <text x="278" y="210" fill="#0F172A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">3s NBC Poll</text>
+  <text x="278" y="232" fill="#475569" font-family="system-ui, sans-serif" font-size="11.5">Server-side</text>
+  <text x="278" y="248" fill="#475569" font-family="system-ui, sans-serif" font-size="11.5">Bearer Token</text>
+
+  <path d="M412 217 H434" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round"/>
+
+  <rect x="440" y="156" width="142" height="122" rx="14" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="456" y="186" fill="#16A34A" font-family="monospace" font-size="11" font-weight="700">STEP 03</text>
+  <text x="456" y="210" fill="#0F172A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">4x Guards</text>
+  <text x="456" y="232" fill="#475569" font-family="system-ui, sans-serif" font-size="11.5">Price, Amount,</text>
+  <text x="456" y="248" fill="#475569" font-family="system-ui, sans-serif" font-size="11.5">Receiver, MD5</text>
+
+  <path d="M590 217 H612" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round"/>
+
+  <rect x="618" y="156" width="102" height="122" rx="14" fill="#0F172A"/>
+  <text x="634" y="186" fill="#22D3EE" font-family="monospace" font-size="11" font-weight="700">STEP 04</text>
+  <text x="634" y="210" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Atomic TX</text>
+  <text x="634" y="232" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">lockForUpdate</text>
+  <text x="634" y="248" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">+ Stock Cut</text>
+
+  <!-- Code snippet box -->
+  <rect x="84" y="304" width="636" height="118" rx="14" fill="#0F172A"/>
+  <text x="106" y="334" fill="#22D3EE" font-family="monospace" font-size="12">$pricing = $this-&gt;computeVerifiedOrderTotals($request-&gt;items, ...);</text>
+  <text x="106" y="360" fill="#FDBA74" font-family="monospace" font-size="12">if (!$this-&gt;bakongPaymentMatchesOrder($bakongCheck, $computedTotal)) abort(422);</text>
+  <text x="106" y="386" fill="#6EE7B7" font-family="monospace" font-size="12">DB::transaction(fn () =&gt; Product::whereIn(...)-&gt;lockForUpdate()-&gt;decrement(...));</text>
+</svg>

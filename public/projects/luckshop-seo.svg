@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F8FAFC"/>
+  <rect x="48" y="42" width="704" height="416" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="84" y="88" fill="#0F172A" font-family="system-ui, sans-serif" font-size="19" font-weight="800">Technical SEO, Schema.org JSON-LD &amp; Route Architecture</text>
+  <text x="84" y="114" fill="#64748B" font-family="monospace" font-size="12">Dynamic Canonical • Open Graph • Google Search Console Ready</text>
+
+  <rect x="84" y="142" width="302" height="278" rx="16" fill="#0F172A"/>
+  <text x="106" y="174" fill="#22D3EE" font-family="monospace" font-size="12" font-weight="700">application/ld+json (Store)</text>
+  <text x="106" y="204" fill="#94A3B8" font-family="monospace" font-size="11.5">{</text>
+  <text x="122" y="226" fill="#E2E8F0" font-family="monospace" font-size="11.5">"@type": "Store",</text>
+  <text x="122" y="248" fill="#E2E8F0" font-family="monospace" font-size="11.5">"name": "LuckShop",</text>
+  <text x="122" y="270" fill="#E2E8F0" font-family="monospace" font-size="11.5">"url": "luckshop-kh.vercel.app",</text>
+  <text x="122" y="292" fill="#E2E8F0" font-family="monospace" font-size="11.5">"addressLocality": "Phnom Penh",</text>
+  <text x="122" y="314" fill="#E2E8F0" font-family="monospace" font-size="11.5">"addressCountry": "KH"</text>
+  <text x="106" y="336" fill="#94A3B8" font-family="monospace" font-size="11.5">}</text>
+  <rect x="106" y="362" width="256" height="36" rx="10" fill="#10B981" fill-opacity="0.18"/>
+  <text x="234" y="384" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="11.5" font-weight="700">✓ URL is available to Google</text>
+
+  <rect x="410" y="142" width="306" height="130" rx="16" fill="#ECFEFF" stroke="#A5F3FC"/>
+  <text x="434" y="176" fill="#0891B2" font-family="system-ui, sans-serif" font-size="14" font-weight="800">Per-Route Dynamic Meta</text>
+  <text x="434" y="202" fill="#334155" font-family="system-ui, sans-serif" font-size="12">Updates canonical link, title,</text>
+  <text x="434" y="222" fill="#334155" font-family="system-ui, sans-serif" font-size="12">og:url, and description on</text>
+  <text x="434" y="242" fill="#334155" font-family="system-ui, sans-serif" font-size="12">/products, /categories, /about</text>
+
+  <rect x="410" y="290" width="306" height="130" rx="16" fill="#FFF7ED" stroke="#FED7AA"/>
+  <text x="434" y="324" fill="#EA580C" font-family="system-ui, sans-serif" font-size="14" font-weight="800">Googlebot Visibility Fix</text>
+  <text x="434" y="350" fill="#334155" font-family="system-ui, sans-serif" font-size="12">Eliminated render-blocking CDN</text>
+  <text x="434" y="370" fill="#334155" font-family="system-ui, sans-serif" font-size="12">and reduced animation delay to</text>
+  <text x="434" y="390" fill="#334155" font-family="system-ui, sans-serif" font-size="12">50ms + prefers-reduced-motion.</text>
+</svg>

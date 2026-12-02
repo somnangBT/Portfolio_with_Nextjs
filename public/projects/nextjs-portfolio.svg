@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -64 800 564" fill="none">
+  <rect x="0" y="-64" width="800" height="564" fill="#FBFBFA"/>
+  <rect x="48" y="40" width="704" height="420" rx="22" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <!-- Top Mockup Bar -->
+  <text x="84" y="84" fill="#18181B" font-family="system-ui, sans-serif" font-size="18" font-weight="800">YORN Somnang<tspan fill="#0891B2">.</tspan></text>
+  <rect x="498" y="66" width="66" height="24" rx="12" fill="#ECFEFF" stroke="#0891B2"/>
+  <text x="531" y="82" text-anchor="middle" fill="#0891B2" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700">EN / ខ្មែរ</text>
+  <rect x="574" y="66" width="90" height="24" rx="12" fill="#18181B"/>
+  <text x="619" y="82" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700">8 Themes</text>
+  <rect x="674" y="66" width="48" height="24" rx="12" fill="#0891B2"/>
+  <text x="698" y="82" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700">CV</text>
+
+  <!-- Hero Mockup -->
+  <text x="84" y="150" fill="#18181B" font-family="system-ui, sans-serif" font-size="30" font-weight="800">Engineering Systems</text>
+  <text x="84" y="188" fill="#0891B2" font-family="system-ui, sans-serif" font-size="30" font-weight="800">That Scale.</text>
+  <text x="84" y="218" fill="#52525B" font-family="system-ui, sans-serif" font-size="12.5">Next.js App Router • TypeScript • Tailwind CSS v4 • Swiss Studio UI</text>
+
+  <!-- Color Swatches Row -->
+  <rect x="84" y="246" width="632" height="72" rx="14" fill="#F4F4F5"/>
+  <text x="106" y="274" fill="#3F3F46" font-family="monospace" font-size="11.5" font-weight="700">DYNAMIC CSS VARIABLE THEME ARCHITECTURE (--theme-primary)</text>
+  <circle cx="122" cy="296" r="10" fill="#0891B2"/>
+  <circle cx="154" cy="296" r="10" fill="#EA580C"/>
+  <circle cx="186" cy="296" r="10" fill="#2563EB"/>
+  <circle cx="218" cy="296" r="10" fill="#059669"/>
+  <circle cx="250" cy="296" r="10" fill="#7C3AED"/>
+  <circle cx="282" cy="296" r="10" fill="#E11D48"/>
+  <circle cx="314" cy="296" r="10" fill="#D97706"/>
+  <circle cx="346" cy="296" r="10" fill="#18181B"/>
+  <text x="380" y="300" fill="#52525B" font-family="monospace" font-size="11">8 Instant Accent Presets • Print-to-PDF CV • ?readonly=true</text>
+
+  <!-- Feature Cards Bottom -->
+  <rect x="84" y="336" width="200" height="92" rx="14" fill="#111315"/>
+  <text x="104" y="366" fill="#F97316" font-family="monospace" font-size="11" font-weight="700">01. SSR &amp; SEO</text>
+  <text x="104" y="390" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Next.js 16 App Router</text>
+  <text x="104" y="410" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="11">Type-safe data &amp; fast LCP</text>
+
+  <rect x="300" y="336" width="200" height="92" rx="14" fill="#ECFEFF" stroke="#A5F3FC"/>
+  <text x="320" y="366" fill="#0891B2" font-family="monospace" font-size="11" font-weight="700">02. BILINGUAL</text>
+  <text x="320" y="390" fill="#0F172A" font-family="system-ui, sans-serif" font-size="13" font-weight="700">English &amp; ភាសាខ្មែរ</text>
+  <text x="320" y="410" fill="#475569" font-family="system-ui, sans-serif" font-size="11">Space Grotesk + Kantumruy</text>
+
+  <rect x="516" y="336" width="200" height="92" rx="14" fill="#F4F4F5"/>
+  <text x="536" y="366" fill="#18181B" font-family="monospace" font-size="11" font-weight="700">03. INTERACTIVE</text>
+  <text x="536" y="390" fill="#18181B" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Dev CMS &amp; Case Modals</text>
+  <text x="536" y="410" fill="#52525B" font-family="system-ui, sans-serif" font-size="11">Zoom, Likes &amp; PDF CV Export</text>
+</svg>
