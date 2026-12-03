@@ -255,6 +255,25 @@ export default function PortfolioApp() {
       window.localStorage.setItem(INQUIRIES_STORAGE_KEY, JSON.stringify(next));
     } catch {}
     notifyStoreChanged();
+
+    // Also email the inquiry to the site owner via Web3Forms. Fire-and-forget:
+    // a network failure must never break the form for the visitor.
+    // (The access key is a public form key by design, safe to ship in client code.)
+    try {
+      void fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: "d71cdfb0-43f2-46f7-ba03-eeaf68c5a9d3",
+          subject: `New portfolio inquiry from ${record.name}`,
+          from_name: record.name,
+          email: record.email,
+          company: record.company,
+          service: record.service,
+          message: record.message,
+        }),
+      }).catch(() => {});
+    } catch {}
   };
 
   const openIntakeWithTopic = (topic = "") => {
