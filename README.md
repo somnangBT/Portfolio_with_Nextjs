@@ -1,3 +1,16 @@
+# YORN Somnang — Portfolio
+
+Personal portfolio of **Yorn Somnang**, Software Engineer & Full-Stack Developer (Phnom Penh, Cambodia) — *Engineering Systems That Scale.*
+
+Built with Next.js, React and TypeScript.
+
+## Featured Project
+
+**[LuckShop](https://luckshop-kh.vercel.app/)** — Khmer-language e-commerce shop for Cambodia with Bakong KHQR / ABA KHQR payments (Laravel + React).
+Live shop: https://luckshop-kh.vercel.app/
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
