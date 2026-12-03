@@ -1063,11 +1063,11 @@ export const COPY = {
       readonlyBadge: "ទម្រង់មើលប៉ុណ្ណោះ",
     },
     hero: {
-      statusPill: "បើកទទួលការងារ SOFTWARE ENGINEER",
+      statusPill: "កំពុងបើកទទួលការងារជា Software Engineer",
       titleLine1: "អភិវឌ្ឍប្រព័ន្ធ Software",
-      titleLine2: "ដែលរឹងមាំ & ទំនើប.",
+      titleLine2: "ដែលសុវត្ថិភាព & ទំនើប.",
       subtitle:
-        "ខ្ញុំជាវិស្វករសូហ្វវែរ Full-Stack អភិវឌ្ឍវេបសាយ Next.js / React, កម្មវិធីទូរស័ព្ទ Kotlin Multiplatform & Flutter, ប្រព័ន្ធ API ដោយ Java Spring Boot, C# (ASP.NET), Laravel ជាមួយ JWT និងប្រព័ន្ធទូទាត់ Bakong KHQR។",
+        "ខ្ញុំជាវិស្វករសូហ្វវែរ Full-Stack — អភិវឌ្ឍគេហទំព័រដោយ Next.js / React, កម្មវិធីទូរស័ព្ទដោយ Kotlin Multiplatform និង Flutter, និងប្រព័ន្ធ API ដោយ Java Spring Boot, C# (ASP.NET) និង Laravel ដោយមានសុវត្ថិភាព JWT និងការទូទាត់តាម Bakong KHQR។",
       exploreBtn: "ទស្សនាស្នាដៃ",
       talkBtn: "ទាក់ទងមកខ្ញុំ",
       downloadCvBtn: "ទាញយក CV",
@@ -1132,7 +1132,7 @@ export const COPY = {
     },
     contact: {
       eyebrow: "ទំនាក់ទំនង & សាកសួរព័ត៌មាន",
-      title: "ត្រៀមខ្លួនកសាងប្រព័ន្ធរឹងមាំជាមួយគ្នាហើយឬនៅ?",
+      title: "ត្រៀមខ្លួនសាងសង់ប្រព័ន្ធដែលសុវត្ថិភាពជាមួយគ្នាហើយឬនៅ?",
       sub: "ប្រសិនបើអ្នកកំពុងជ្រើសរើសបុគ្គលិក Full-Stack, Mobile (Kotlin Multiplatform / Flutter), Backend (Spring Boot, C# ASP.NET, Laravel + JWT) ឬត្រូវការ Bakong KHQR សូមទាក់ទងមកខ្ញុំ។",
       emailLabel: "អ៊ីមែលផ្ទាល់",
       phoneLabel: "លេខទូរស័ព្ទផ្ទាល់",
