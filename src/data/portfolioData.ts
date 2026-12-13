@@ -890,6 +890,23 @@ export const EXPERIENCES: ExperienceCard[] = [
       km: "សាងសង់ប្រព័ន្ធ Next.js 16 + Supabase + Gemini AI ជាមួយ Quotation PDF, Excel Export និង QR / Telegram Checkout។",
     },
   },
+  {
+    id: "beltei-web-developer-intern",
+    badge: "BI",
+    organization: {
+      en: "BELTEI International University",
+      km: "សាកលវិទ្យាល័យអន្តរជាតិ ប៊ែលធី",
+    },
+    role: {
+      en: "Web Developer Intern",
+      km: "និស្សិតហាត់ការ Web Developer",
+    },
+    period: "3 Months",
+    summary: {
+      en: "Completed a 3-month web development internship at BELTEI International University, building and maintaining university web pages.",
+      km: "ហាត់ការផ្នែកអភិវឌ្ឍន៍គេហទំព័ររយៈពេល ៣ ខែ នៅសាកលវិទ្យាល័យអន្តរជាតិ ប៊ែលធី សាងសង់ និងថែទាំទំព័រគេហទំព័រសាកលវិទ្យាល័យ។",
+    },
+  },
 ];
 
 export const TECH_STACK_GROUPS = [
