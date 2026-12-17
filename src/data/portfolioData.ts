@@ -975,8 +975,8 @@ export const COPY = {
     },
     hero: {
       statusPill: "OPEN FOR SOFTWARE ENGINEERING ROLES",
-      titleLine1: "Engineering Systems",
-      titleLine2: "That Scale.",
+      titleLine1: "YORN SOMNANG",
+      titleLine2: "Junior Developer",
       subtitle:
         "Full-Stack Software Engineer building Next.js web platforms, Kotlin Multiplatform & Flutter mobile apps, Java Spring Boot / C# ASP.NET / Laravel APIs with JWT security, and NBC Bakong KHQR FinTech integrations.",
       exploreBtn: "Explore Projects",
@@ -1081,8 +1081,8 @@ export const COPY = {
     },
     hero: {
       statusPill: "កំពុងបើកទទួលការងារជា Software Engineer",
-      titleLine1: "អភិវឌ្ឍប្រព័ន្ធ Software",
-      titleLine2: "ដែលសុវត្ថិភាព & ទំនើប.",
+      titleLine1: "យ៉ន សំណាង",
+      titleLine2: "Junior Developer",
       subtitle:
         "ខ្ញុំជាវិស្វករសូហ្វវែរ Full-Stack — អភិវឌ្ឍគេហទំព័រដោយ Next.js / React, កម្មវិធីទូរស័ព្ទដោយ Kotlin Multiplatform និង Flutter, និងប្រព័ន្ធ API ដោយ Java Spring Boot, C# (ASP.NET) និង Laravel ដោយមានសុវត្ថិភាព JWT និងការទូទាត់តាម Bakong KHQR។",
       exploreBtn: "ទស្សនាស្នាដៃ",
