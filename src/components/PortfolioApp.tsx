@@ -933,13 +933,13 @@ export default function PortfolioApp() {
                   href="https://www.credly.com/badges/c53a22ef-704b-4483-8ccf-460b838cf601"
                   target="_blank"
                   rel="noreferrer"
-                  className="shrink-0 overflow-hidden rounded-xl"
+                  className="shrink-0 overflow-hidden rounded-xl border border-zinc-200"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src="/cisco-python-essentials-badge.png"
-                    alt="Python Essentials 1 verified badge from Cisco Networking Academy"
-                    className="h-auto w-48 sm:w-52"
+                    alt="Python Essentials 1 certificate from Cisco Networking Academy"
+                    className="h-auto w-56 sm:w-64"
                     loading="lazy"
                   />
                 </a>
