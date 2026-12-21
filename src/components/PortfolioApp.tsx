@@ -849,6 +849,45 @@ export default function PortfolioApp() {
                 </div>
               </div>
             </ScrollReveal>
+
+            {/* Claude Academy completion badge */}
+            <ScrollReveal variant="fade-up" delayMs={160} className="mt-5">
+              <div className="flex flex-col items-center gap-5 rounded-2xl border border-zinc-200/80 bg-white p-6 shadow-2xs sm:flex-row sm:gap-7">
+                <a
+                  href="https://academy.claude.com/verify/6b72302262756c8b73dfcb2441840e86"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="shrink-0 overflow-hidden rounded-xl border border-zinc-200"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/claude-code-101-badge.png"
+                    alt="Claude Code 101 course completion badge from Claude Academy"
+                    className="h-auto w-56 sm:w-64"
+                    loading="lazy"
+                  />
+                </a>
+                <div className="text-center sm:text-left">
+                  <p className="flex items-center justify-center gap-2 text-xs font-bold tracking-wider text-zinc-500 uppercase sm:justify-start">
+                    <Award className="h-4 w-4 text-theme" />
+                    {t.experience.badgeHeading}
+                  </p>
+                  <h3 className="font-display mt-2 text-lg font-bold text-zinc-950">
+                    {t.experience.badgeTitle}
+                  </h3>
+                  <p className="mt-1 text-sm text-zinc-600">{t.experience.badgeSub}</p>
+                  <a
+                    href="https://academy.claude.com/verify/6b72302262756c8b73dfcb2441840e86"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-theme mt-3 inline-flex items-center gap-1.5 text-xs font-semibold hover:underline"
+                  >
+                    {t.experience.badgeVerify}
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                </div>
+              </div>
+            </ScrollReveal>
           </div>
         </section>
 

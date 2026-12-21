@@ -1012,6 +1012,10 @@ export const COPY = {
       subtitle:
         "Hands-on experience shipping live full-stack web systems, cross-platform mobile architecture, FinTech KHQR clearing workflows, and enterprise APIs.",
       stackHeading: "Technical Stack & Engineering Tools",
+      badgeHeading: "Course Completion Badge",
+      badgeTitle: "Claude Code 101 — Claude Academy",
+      badgeSub: "Course completion badge issued December 21, 2026",
+      badgeVerify: "Verify badge",
     },
     about: {
       eyebrow: "ABOUT ME",
@@ -1118,6 +1122,10 @@ export const COPY = {
       subtitle:
         "បទពិសោធន៍ជាក់ស្តែងក្នុងការសាងសង់ប្រព័ន្ធ Web E-Commerce, Mobile Cross-Platform, Enterprise APIs និងប្រតិបត្តិការទូទាត់ KHQR។",
       stackHeading: "ជំនាញ និងបច្ចេកវិទ្យាស្នូល (Tech Stack)",
+      badgeHeading: "Badge បញ្ចប់វគ្គសិក្សា",
+      badgeTitle: "Claude Code 101 — Claude Academy",
+      badgeSub: "Badge បញ្ចប់វគ្គសិក្សា ចេញថ្ងៃទី 21 ខែធ្នូ ឆ្នាំ 2026",
+      badgeVerify: "ផ្ទៀងផ្ទាត់ badge",
     },
     about: {
       eyebrow: "អំពីខ្ញុំ",
