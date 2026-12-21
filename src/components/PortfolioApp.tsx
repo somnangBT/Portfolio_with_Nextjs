@@ -827,7 +827,7 @@ export default function PortfolioApp() {
                   <Code2 className="h-4 w-4 text-theme" />
                   {t.experience.stackHeading}
                 </div>
-                <div className="mt-4 grid gap-5 md:grid-cols-2">
+                <div className="mt-4 grid gap-5 md:grid-cols-3">
                   {TECH_STACK_GROUPS.map((group) => (
                     <div key={group.group.en} className="space-y-2.5">
                       <p className="flex items-center gap-1.5 text-xs font-bold text-zinc-900">
@@ -851,7 +851,7 @@ export default function PortfolioApp() {
             </ScrollReveal>
 
             {/* Claude Academy completion badges */}
-            <div className="mt-5 grid gap-5 md:grid-cols-2">
+            <div className="mt-5 grid gap-5 md:grid-cols-3">
             <ScrollReveal variant="fade-up" delayMs={160} className="h-full">
               <div className="flex h-full flex-col items-center gap-5 rounded-2xl border border-zinc-200/80 bg-white p-6 text-center shadow-2xs">
                 <a
@@ -917,6 +917,43 @@ export default function PortfolioApp() {
                   <p className="mt-1 text-sm text-zinc-600">{t.experience.badgeSub}</p>
                   <a
                     href="https://academy.claude.com/verify/9205d2dd1e1fed817d47377dc5fb1d5a"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-theme mt-3 inline-flex items-center gap-1.5 text-xs font-semibold hover:underline"
+                  >
+                    {t.experience.badgeVerify}
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                </div>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal variant="fade-up" delayMs={240} className="h-full">
+              <div className="flex h-full flex-col items-center gap-5 rounded-2xl border border-zinc-200/80 bg-white p-6 text-center shadow-2xs">
+                <a
+                  href="https://www.credly.com/badges/c53a22ef-704b-4483-8ccf-460b838cf601"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="shrink-0 overflow-hidden rounded-xl"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/cisco-python-essentials-badge.png"
+                    alt="Python Essentials 1 verified badge from Cisco Networking Academy"
+                    className="h-auto w-48 sm:w-52"
+                    loading="lazy"
+                  />
+                </a>
+                <div className="text-center">
+                  <p className="flex items-center justify-center gap-2 text-xs font-bold tracking-wider text-zinc-500 uppercase">
+                    <Award className="h-4 w-4 text-theme" />
+                    {t.experience.badgeHeading}
+                  </p>
+                  <h3 className="font-display mt-2 text-lg font-bold text-zinc-950">
+                    {t.experience.badge3Title}
+                  </h3>
+                  <p className="mt-1 text-sm text-zinc-600">{t.experience.badge3Sub}</p>
+                  <a
+                    href="https://www.credly.com/badges/c53a22ef-704b-4483-8ccf-460b838cf601"
                     target="_blank"
                     rel="noreferrer"
                     className="text-theme mt-3 inline-flex items-center gap-1.5 text-xs font-semibold hover:underline"
