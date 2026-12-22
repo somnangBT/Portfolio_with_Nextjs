@@ -851,7 +851,7 @@ export default function PortfolioApp() {
             </ScrollReveal>
 
             {/* Claude Academy completion badges */}
-            <div className="mt-5 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+            <div className="mt-5 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             <ScrollReveal variant="fade-up" delayMs={160} className="h-full">
               <div className="flex h-full flex-col items-center gap-5 rounded-2xl border border-zinc-200/80 bg-white p-6 text-center shadow-2xs">
                 <a
@@ -991,6 +991,43 @@ export default function PortfolioApp() {
                   <p className="mt-1 text-sm text-zinc-600">{t.experience.badge4Sub}</p>
                   <a
                     href="https://www.hackerrank.com/certificates/6e13b2992ec4"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-theme mt-3 inline-flex items-center gap-1.5 text-xs font-semibold hover:underline"
+                  >
+                    {t.experience.badgeVerify}
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                </div>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal variant="fade-up" delayMs={350} className="h-full">
+              <div className="flex h-full flex-col items-center gap-5 rounded-2xl border border-zinc-200/80 bg-white p-6 text-center shadow-2xs">
+                <a
+                  href="https://www.hackerrank.com/certificates/d6ba9cf050ab"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="shrink-0 overflow-hidden rounded-xl border border-zinc-200"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/hackerrank-frontend-react-certificate.png"
+                    alt="Frontend Developer (React) certificate from HackerRank"
+                    className="h-auto w-56 sm:w-64"
+                    loading="lazy"
+                  />
+                </a>
+                <div className="text-center">
+                  <p className="flex items-center justify-center gap-2 text-xs font-bold tracking-wider text-zinc-500 uppercase">
+                    <Award className="h-4 w-4 text-theme" />
+                    {t.experience.badgeHeading}
+                  </p>
+                  <h3 className="font-display mt-2 text-lg font-bold text-zinc-950">
+                    {t.experience.badge5Title}
+                  </h3>
+                  <p className="mt-1 text-sm text-zinc-600">{t.experience.badge5Sub}</p>
+                  <a
+                    href="https://www.hackerrank.com/certificates/d6ba9cf050ab"
                     target="_blank"
                     rel="noreferrer"
                     className="text-theme mt-3 inline-flex items-center gap-1.5 text-xs font-semibold hover:underline"
