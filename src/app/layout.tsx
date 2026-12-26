@@ -21,6 +21,10 @@ const kantumruy = Kantumruy_Pro({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://yorn-somnang.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
   title: "YORN Somnang — Software Engineer & Full-Stack Developer",
   description:
     "Full-Stack Software Engineering portfolio of Yorn Somnang (somnangBT) in Phnom Penh, Cambodia. Specializing in Next.js, React, Kotlin Multiplatform, Flutter, Java Spring Boot, C# (ASP.NET), Laravel APIs, JWT security, and NBC Bakong / ABA KHQR FinTech integrations.",
@@ -44,6 +48,23 @@ export const metadata: Metadata = {
     description:
       "Building scalable Next.js web platforms, Kotlin Multiplatform & Flutter apps, Java Spring Boot / C# ASP.NET / Laravel APIs with JWT, and KHQR FinTech integrations.",
     type: "website",
+    url: "https://yorn-somnang.vercel.app/",
+    siteName: "YORN Somnang Portfolio",
+    images: [
+      {
+        url: "/images/yorn-somnang.webp",
+        width: 1024,
+        height: 1024,
+        alt: "YORN Somnang — Software Engineer & Full-Stack Developer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "YORN Somnang — Software Engineer & Full-Stack Developer",
+    description:
+      "Building scalable Next.js web platforms, Kotlin Multiplatform & Flutter apps, Java Spring Boot / C# ASP.NET / Laravel APIs with JWT, and KHQR FinTech integrations.",
+    images: ["/images/yorn-somnang.webp"],
   },
 };
 
