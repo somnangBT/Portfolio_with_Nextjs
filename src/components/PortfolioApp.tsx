@@ -1038,6 +1038,29 @@ export default function PortfolioApp() {
                 </div>
               </div>
             </ScrollReveal>
+            <ScrollReveal variant="fade-up" delayMs={400} className="h-full">
+              <div className="flex h-full flex-col items-center gap-5 rounded-2xl border border-zinc-200/80 bg-white p-6 text-center shadow-2xs">
+                <div className="shrink-0 overflow-hidden rounded-xl border border-zinc-200">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/cisco-cybersecurity-badge.png"
+                    alt="Introduction to Cybersecurity verified badge from Cisco Networking Academy"
+                    className="h-auto w-40 sm:w-48"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="text-center">
+                  <p className="flex items-center justify-center gap-2 text-xs font-bold tracking-wider text-zinc-500 uppercase">
+                    <Award className="h-4 w-4 text-theme" />
+                    {t.experience.badgeHeading}
+                  </p>
+                  <h3 className="font-display mt-2 text-lg font-bold text-zinc-950">
+                    {t.experience.badge6Title}
+                  </h3>
+                  <p className="mt-1 text-sm text-zinc-600">{t.experience.badge6Sub}</p>
+                </div>
+              </div>
+            </ScrollReveal>
             </div>
           </div>
         </section>
