@@ -1043,9 +1043,9 @@ export default function PortfolioApp() {
                 <div className="shrink-0 overflow-hidden rounded-xl border border-zinc-200">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src="/cisco-cybersecurity-badge.png"
-                    alt="Introduction to Cybersecurity verified badge from Cisco Networking Academy"
-                    className="h-auto w-40 sm:w-48"
+                    src="/cisco-cybersecurity-certificate.png"
+                    alt="Introduction to Cybersecurity certificate from Cisco Networking Academy"
+                    className="h-auto w-56 sm:w-64"
                     loading="lazy"
                   />
                 </div>
