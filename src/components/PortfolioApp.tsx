@@ -353,7 +353,7 @@ export default function PortfolioApp() {
       <main className="overflow-x-clip">
         {/* ================= 1. HERO SECTION ================= */}
         <section id="hero" className="scroll-mt-20 mx-auto max-w-[1180px] px-4 pb-14 pt-10 sm:px-6 sm:pt-14 lg:px-8 lg:pb-20 lg:pt-16">
-          <div className="grid items-center gap-12 lg:grid-cols-[1.12fr_0.88fr]">
+          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.12fr_0.88fr]">
             {/* Hero Left */}
             <div>
               <a
@@ -600,7 +600,7 @@ export default function PortfolioApp() {
             </ScrollReveal>
 
             {/* 3 Dark Service Cards */}
-            <div className="relative mt-10 grid gap-5 md:grid-cols-3">
+            <div className="relative mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
               {SERVICES.map((svc, idx) => (
                 <ScrollReveal key={svc.id} variant="fade-up" delayMs={idx * 100} className="h-full">
                   <button
@@ -673,7 +673,7 @@ export default function PortfolioApp() {
           </div>
 
           {/* 3-Column Project Cards Grid */}
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {filteredProjects.map((project, idx) => {
               const isLiked = Boolean(likedIds[project.id]);
               const likesCount = project.initialLikes + (isLiked ? 1 : 0);
@@ -690,7 +690,7 @@ export default function PortfolioApp() {
                     className="group flex h-full cursor-pointer flex-col overflow-hidden rounded-2xl border border-zinc-200/90 bg-white transition duration-200 hover:-translate-y-1 hover:shadow-xl"
                   >
                   {/* Top Badge Bar (Cleanly separated so 16:10 screenshots display unobstructed) */}
-                  <div className="flex items-center justify-between border-b border-zinc-100 bg-zinc-50/90 px-4 py-2.5">
+                  <div className="flex flex-wrap items-center justify-between gap-1.5 border-b border-zinc-100 bg-zinc-50/90 px-4 py-2.5">
                     <span className="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11px] font-bold text-zinc-900">
                       {project.category}
                     </span>
@@ -725,7 +725,7 @@ export default function PortfolioApp() {
                   <div className="flex flex-1 flex-col justify-between p-5">
                     <div>
                       <div className="flex items-center justify-between gap-2 text-xs text-zinc-500">
-                        <span className="truncate font-medium">
+                        <span className="min-w-0 truncate font-medium">
                           {project.clientOrScope[lang]}
                         </span>
                         <div
@@ -799,7 +799,7 @@ export default function PortfolioApp() {
             </ScrollReveal>
 
             {/* 3 Elevated Experience Cards */}
-            <div className="mt-10 grid gap-5 md:grid-cols-3">
+            <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
               {EXPERIENCES.map((exp, idx) => (
                 <ScrollReveal key={exp.id} variant="fade-up" delayMs={idx * 100} className="h-full">
                   <div className="flex h-full flex-col items-center rounded-2xl border border-zinc-200/80 bg-white p-6 text-center shadow-2xs transition hover:shadow-md">
@@ -827,7 +827,7 @@ export default function PortfolioApp() {
                   <Code2 className="h-4 w-4 text-theme" />
                   {t.experience.stackHeading}
                 </div>
-                <div className="mt-4 grid gap-5 md:grid-cols-3">
+                <div className="mt-4 grid grid-cols-1 gap-5 md:grid-cols-3">
                   {TECH_STACK_GROUPS.map((group) => (
                     <div key={group.group.en} className="space-y-2.5">
                       <p className="flex items-center gap-1.5 text-xs font-bold text-zinc-900">
@@ -851,7 +851,7 @@ export default function PortfolioApp() {
             </ScrollReveal>
 
             {/* Claude Academy completion badges */}
-            <div className="mt-5 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+            <div className="mt-5 grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
             <ScrollReveal variant="fade-up" delayMs={160} className="h-full">
               <div className="flex h-full flex-col items-center gap-5 rounded-2xl border border-zinc-200/80 bg-white p-6 text-center shadow-2xs">
                 <a
@@ -1068,7 +1068,7 @@ export default function PortfolioApp() {
         {/* ================= 5. ABOUT / BIO, METRICS & CV ================= */}
         <section id="about" className="scroll-mt-20 mx-auto max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
           <ScrollReveal variant="fade-up">
-            <div className="mb-8 grid items-start gap-6 lg:grid-cols-[0.95fr_1.35fr] lg:gap-12">
+            <div className="mb-8 grid grid-cols-1 items-start gap-6 lg:grid-cols-[0.95fr_1.35fr] lg:gap-12">
               <div>
                 <p className="text-theme text-[11px] font-bold tracking-[0.18em] uppercase">
                   {t.about.eyebrow}
@@ -1100,7 +1100,7 @@ export default function PortfolioApp() {
 
           <ScrollReveal variant="scale-in" delayMs={80}>
             <div className="bg-theme-soft border-theme-soft rounded-3xl border p-6 sm:p-10">
-              <div className="grid gap-6 divide-y divide-zinc-900/10 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+              <div className="grid grid-cols-1 gap-6 divide-y divide-zinc-900/10 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
                 {t.about.stats.map((stat, idx) => {
                   const icons = [
                     <Layers key="layers" className="h-4 w-4 text-theme" />,
@@ -1200,7 +1200,7 @@ export default function PortfolioApp() {
 
         {/* ================= 7. CONTACT & INQUIRIES ================= */}
         <section id="contact" className="scroll-mt-20 mx-auto max-w-[1180px] px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-          <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
             {/* Left Info */}
             <div>
               <p className="text-theme text-[11px] font-bold tracking-[0.18em] uppercase">
@@ -1213,7 +1213,7 @@ export default function PortfolioApp() {
                 {t.contact.sub}
               </p>
 
-              <div className="mt-7 grid gap-4 sm:grid-cols-2">
+              <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <a
                   href={`mailto:${PROFILE.email}`}
                   className="flex items-center gap-3.5 rounded-2xl border border-zinc-200/90 bg-white p-4 shadow-2xs transition hover:border-zinc-300 hover:shadow-sm"
@@ -1304,7 +1304,7 @@ export default function PortfolioApp() {
       {/* ================= 8. DARK FOOTER ================= */}
       <footer className="no-print bg-[#0E1012] text-zinc-300">
         <div className="mx-auto max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-          <div className="grid gap-10 md:grid-cols-[1.4fr_0.8fr_1fr]">
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-[1.4fr_0.8fr_1fr]">
             <div>
               <a
                 href="#hero"

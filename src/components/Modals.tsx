@@ -288,7 +288,7 @@ export function ProjectCaseStudyModal({
           </div>
 
           {/* 2-Column Technical Breakdown */}
-          <div className="mt-7 grid gap-7 lg:grid-cols-[1.55fr_1fr]">
+          <div className="mt-7 grid grid-cols-1 gap-7 lg:grid-cols-[1.55fr_1fr]">
             <div>
               <h2 className="font-display text-2xl font-bold tracking-tight text-zinc-950">
                 {project.title[lang]}
@@ -304,7 +304,7 @@ export function ProjectCaseStudyModal({
                     ? "ស្ថាបត្យកម្ម & មុខងារសំខាន់ៗ"
                     : "ENGINEERING DELIVERABLES & SCOPE"}
                 </p>
-                <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+                <div className="mt-3 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                   {project.deliverables.map((d, idx) => (
                     <div
                       key={idx}
@@ -503,7 +503,7 @@ export function IntakeModal({
           {lang === "km" ? "ចាប់ផ្តើមពិភាក្សាការងារ ឬគម្រោង" : "Start a Software or Hiring Inquiry"}
         </h3>
 
-        <div className="mt-4 grid gap-5 md:grid-cols-[1.35fr_1fr]">
+        <div className="mt-4 grid grid-cols-1 gap-5 md:grid-cols-[1.35fr_1fr]">
           {submitted ? (
             <div className="flex flex-col items-start justify-center rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5">
               <CheckCircle2 className="h-9 w-9 text-emerald-600" />
@@ -536,7 +536,7 @@ export function IntakeModal({
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-3">
-              <div className="grid gap-3 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <div>
                   <label className="text-xs font-semibold text-zinc-700">
                     {lang === "km" ? "ឈ្មោះ *" : "Your Name *"}
@@ -565,7 +565,7 @@ export function IntakeModal({
                 </div>
               </div>
 
-              <div className="grid gap-3 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <div>
                   <label className="text-xs font-semibold text-zinc-700">
                     {lang === "km" ? "ក្រុមហ៊ុន / គម្រោង" : "Company / Team"}
@@ -897,7 +897,7 @@ export function CvModal({
             <h2 className="text-xs font-bold tracking-widest text-zinc-400 uppercase">
               TECHNICAL SKILLS
             </h2>
-            <div className="mt-2 grid gap-3 sm:grid-cols-2">
+            <div className="mt-2 grid grid-cols-1 gap-3 sm:grid-cols-2">
               {TECH_STACK_GROUPS.map((g) => (
                 <div
                   key={g.group.en}
